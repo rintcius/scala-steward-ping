@@ -23,7 +23,7 @@ lazy val root = (project in file("."))
       "io.github.kirill5k" %% "mongo4cats-core" % "0.8.0",
       "is.cir" %% "ciris" % "3.15.2",
       "org.http4s" %% "http4s-server" % "1.0.0-M50",
-      "org.scalameta" %% "munit" % "1.3.6",
+      "org.scalameta" %% "munit" % "1.3.7",
       "org.scodec" %% "scodec-core" % "1.11.11",
       "org.scodec" %% "scodec-bits" % "1.2.5",
       "org.typelevel" %% "cats-core" % "2.13.0",
